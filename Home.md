@@ -1,0 +1,6 @@
+# Mojolicious::Plugin::Geolocation::MMDB
+
+This [Mojolicious](https://mojolicious.org/) plugin provides a helper that maps IPv4 and IPv6 addresses to location information such as country and city names.
+
+- [Documentation](https://metacpan.org/pod/Mojolicious::Plugin::Geolocation::MMDB)
+- [Debian and RPM packages](https://build.opensuse.org/package/show/home:voegelas/perl-Mojolicious-Plugin-Geolocation-MMDB)
